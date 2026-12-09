@@ -1,4 +1,6 @@
-theme: minima
-title: "Respect Among Study Spaces"
+remote_theme: pages-themes/cayman@v0.2.0
+plugins:
+  - jekyll-remote-theme
+title: "Respect Among Study Spaces Across Carleton"
 description: "PDAP for HIST 3000 Fall 2026"
 author: "Isaiah Deryaw"
