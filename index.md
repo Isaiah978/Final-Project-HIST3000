@@ -1,8 +1,7 @@
 See the [Paradata](paradata.md) page for my methods, choices and problems.
 
 ## 1. Research Question
-[your writing]
-
+This project asks whether certain study spaces across campus are respected more by students than others. I became interested in this topic because certain areas of campus feel a little dirtier than others. This seemed interesting to me because certain buildings are used mostly by certain degrees (Mackenzie is mainly engineering, Loeb has a lot of [check: see below], etc.). My initial question assumed that each study space was used by its intended students, but as I worked through collecting data, it became apparent to me that you cannot judge a space based on who is presumed to be there. So my question switched to whether certain buildings are treated with more respect than others. This idea then changed slightly to whether certain types of study spaces are treated differently.
 ## 2. Data Collection Strategy & Tool
 [your writing]
 
