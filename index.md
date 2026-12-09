@@ -1,11 +1,15 @@
 See the [Paradata](paradata.md) page for my methods, choices and problems.
 
 ## 1. Research Question
-This project asks whether certain study spaces across campus are respected more by students than others. I became interested in this topic because certain areas of campus feel a little dirtier than others. This seemed interesting to me because certain buildings are used mostly by certain degrees (Mackenzie is mainly engineering, Loeb has a lot of [check: see below], etc.). My initial question assumed that each study space was used by its intended students, but as I worked through collecting data, it became apparent to me that you cannot judge a space based on who is presumed to be there. So my question switched to whether certain buildings are treated with more respect than others. This idea then changed slightly to whether certain types of study spaces are treated differently.
-## 2. Data Collection Strategy & Tool
-[your writing]
 
-![A study space as I recorded it](photo_clean.jpg)
+This project asks whether certain study spaces across campus are respected more by students than others. I became interested in this topic because certain areas of campus feel a little dirtier than others. This seemed interesting to me because certain buildings are used mostly by certain degrees (Mackenzie is mainly engineering, Loeb has a lot of environmental sciences, etc.). My initial question assumed that each study space was used by its intended students, but as I worked through collecting data, it became apparent to me that you cannot judge a space based on who is presumed to be there. So my question switched to whether certain buildings are treated with more respect than others. This idea then changed slightly to whether certain types of study spaces are treated differently.
+
+## 2. Data Collection Strategy & Tool
+
+I built a recording form in KoBoToolbox that asked for the building, the type of study space, the date and time, and how many people were in the area. It then recorded what was left behind: the type of garbage (such as food wrappers, chip bags or drink cans), whether the table was clean, a little messy or very messy, whether the chairs were pushed in, and any writing on the table or whiteboard. Each entry also included a photo and GPS location. I collected data on the weekend (Friday afternoon and Saturday morning) and early in the week (Monday evening and Tuesday) to add variety to my data. This is because campus is not as busy on the weekends, so it may be harder to catch study spaces the way students leave them. I visited the same areas of these study spaces over multiple days to see if there was a difference in the way they were day to day, but also because some of these buildings had one or two large main study areas.
+
+![A study space as I recorded it]<img width="1536" height="2048" alt="image" src="https://github.com/user-attachments/assets/bf298517-830c-4da6-bef2-8d199e77b122" />
+
 
 ## 3. Data Collection & Transformation
 [your writing]
