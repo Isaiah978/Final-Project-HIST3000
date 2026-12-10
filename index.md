@@ -33,17 +33,22 @@ Data: [raw](data/raw/) · [cleaned](data/clean/pdap_data.csv) · Code: [analysis
 
 > Chi-square test (with Yates' correction): χ²(1, N = 48) = 12.65, p < 0.001
 
-[what it means, 1–2 paragraphs]
+Garbage was left behind far more often early in the week than on the weekend. On weekday visits (Monday and Tuesday), garbage was found 11 out of 19 times (58%), compared to only 2 out of 29 times (7%) on the weekend visits (Friday afternoon and Saturday morning). I counted Friday afternoon as part of the weekend because campus was already quiet and felt more like a weekend than a school day. The chi-square test shows a difference this large is very unlikely to be due to chance (p < 0.001).
+
+One explanation is how busy campus was. On weekday visits there were about 4 people in each study area on average, compared to about 2 on the weekend, and visits where garbage was left had more people around than visits without it. More students using a space means more chances for something to be left behind. I think this happens for a few reasons: more people simply means more chances for a mess, students rushing between classes may not take the time to clean up after themselves, and many students eat on campus between classes during the week, which adds more food garbage. However, this result has an important limit. My weekday visits were in the evening when I was finished all my classes, while my weekend visits were in the afternoon or morning. This means the difference could be partly about time of day rather than weekday versus weekend, since evening visits come after a full day of use. I also do not know when the cleaning staff come through each building, which could change the results I found.
+
 
 ### Which spaces get messy
 ![What gets left behind at each type of study space](assets/WhatsFoundAtEachStudySpace.png)
 
-[1–2 paragraphs]
+The type of study space made a clear difference to how it was left. Open tables were the messiest: 82% of visits found the table left at least a little messy, 77% had chairs not pushed in, and 36% had garbage left behind. Open tables were also the only type with whiteboard writing or personal items left behind, although this is partly because the whiteboards are near open tables. Fixed table-chairs, where the seat is attached to the table and floor, were the cleanest, at 20% or less for everything I recorded. Closed-in desks fell in between.
+
+I think open tables get messier because they are usually used by groups, who bring more food and belongings than one person studying alone. Open tables are also shared, so they can feel like nobody's responsibility, while a fixed single seat feels more like your own space for the time you are there. It is also important to be careful with some of these results. I only recorded single tables 4 times and large tables 3 times, so one messy visit changes their percentages a lot. The comparison between open tables (22 visits) and fixed table-chairs (10 visits) is the most reliable. My "marks on table" results are also probably too low, because I filled in that question less often in my later visits.
 
 ### How it all connects
 ![Correlation grid](assets/HeatMapForPDAP.png)
 
-[1 paragraph]
+his correlation grid shows which things tended to happen together across all 45 visits with a recorded table condition. Red squares mean two things happened together more often, and blue squares mean they rarely did. The bottom row shows what goes with a messy table. Messiness was most strongly connected to open tables (0.55), chip bags (0.43), soft drinks and food wrappers (0.32), and weekday visits (0.31). It was negatively connected to fixed table-chairs (−0.37), meaning those spaces were usually clean. This supports both of my other findings: the space type and the day of the week both relate to how a space is left. I think respect depends on the type of space, but also on where the space is located on campus. Nicol is a large building right at the front of campus, Mackenzie is more hidden, and Loeb is at the very back for most people. A building's location may change how many people pass through it and how often its study spaces are used, which could affect how they are left. Some squares are not meaningful findings. A building can never correlate positively with another building, because each visit only happened in one place, so those squares are always blue.
 
 ### Listen to the data
 Low notes = clean tables, high notes = messy ones.
@@ -60,7 +65,7 @@ Low notes = clean tables, high notes = messy ones.
 **Nicol**
 <audio controls src="assets/nicol_mp3.mp3"></audio>
 
-[1 paragraph: what you hear, what sound shows that charts don't]
+
 
 ## Conclusion
 [your writing]
