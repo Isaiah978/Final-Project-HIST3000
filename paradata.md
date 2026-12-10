@@ -42,9 +42,9 @@ I was new to GitHub, so things like finding the edit button and making folders t
 
 ## Help and Credit
 
-- Dr. Graham gave me advice that changed my recording methods and approved my extension. My analysis is based on the R and network exercises from class.
+- Dr. Graham gave me advice that changed my recording methods. My analysis is based on the R and network exercises from class.
 - My roommate suggested better locations for collecting data.
-- I used Claude (an AI assistant) to help clean my data, write the R code for my charts and test, and help edit and draft my writing from my own notes and ideas. I collected all the data, ran the code in Colab, fixed errors, chose which visuals to keep, and decided on my interpretations.
+- I used AI to help write the R code for my charts and test. Using it, I described what I wanted and got walked through what I needed. I collected all the data, ran the code in Colab, fixed errors, chose which visuals to keep, and decided on my interpretations.
 - Tools: KoBoToolbox, Excel, R in Google Colab, TwoTone, GitHub Pages.
 
 
