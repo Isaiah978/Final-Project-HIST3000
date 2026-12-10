@@ -2,7 +2,7 @@
 layout: page
 title: Paradata
 ---
-My weekly PDAP updates from earlier in the term are in my private research compendium: [PDAP-update.md](https://github.com/Isaiah978/PDAP/blob/main/PDAP-update.md)
+My weekly PDAP updates from earlier in the term are in my private research compendium: [PDAP-update.md](https://github.com/Isaiah978/PDAP/blob/main/PDAP)
 
 ## Choices I made
 
