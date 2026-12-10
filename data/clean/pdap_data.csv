@@ -1,0 +1,49 @@
+row,building,date,time,day_type,people,tables,chairs,candy,chips,energy,soft_drink,water,food_wrapper,garbage_any,notes,check,space,filled_in,marks,whiteboard,personal_items,lights_on
+3,Nicol,2026-12-04,14:47,Weekend,6+,A Little Messy,None,0,0,0,0,0,0,No,Crumbs on the table,,Open table,,1,0,0,0
+4,Nicol,2026-12-04,14:48,Weekend,2 6+,Clean,Some,0,0,0,0,0,0,No,,Two answers for people (2 and 6+); pick one,Closed-in desk,,0,0,0,0
+5,Mackenzie,2026-12-04,14:52,Weekend,1,Clean,Some,0,0,0,0,0,0,No,,,Open table,Tables filled from trend: all other weekend Mackenzie visits were Clean,1,0,0,0
+6,Mackenzie,2026-12-04,14:53,Weekend,1,Clean,All,0,0,0,0,0,0,No,,,Fixed table-chair,,0,0,0,0
+8,Mackenzie,2026-12-04,14:55,Weekend,1,Clean,Some,0,0,0,0,0,0,No,Garbage on the floor,,Fixed table-chair,,0,0,0,0
+9,MacOdrum Library,2026-12-04,15:56,Weekend,5,Clean,Some,0,0,0,0,0,0,No,,,Large table,,0,0,0,0
+10,MacOdrum Library,2026-12-04,15:59,Weekend,6+,Clean,All,0,0,0,0,0,0,No,,,Closed-in desk,,0,0,0,0
+11,MacOdrum Library,2026-12-04,16:02,Weekend,6+,Clean,All,0,0,0,0,0,0,No,,,Closed-in desk,,0,0,0,0
+12,MacOdrum Library,2026-12-04,16:03,Weekend,6+,A Little Messy,None,0,0,0,0,0,0,No,,,Single table,,1,0,0,0
+14,Loeb,2026-12-04,16:08,Weekend,4,Very Messy (not clean),All,1,0,0,0,0,0,Yes,,,Open table,,1,1,1,0
+15,Loeb,2026-12-04,16:10,Weekend,6+,A Little Messy,Some,0,0,0,0,0,0,No,,,Open table,,1,1,0,0
+16,Loeb,2026-12-04,16:12,Weekend,2,A Little Messy,All,0,0,0,0,0,0,No,Magazine on the floor,,Fixed table-chair,,0,0,0,0
+17,Loeb,2026-12-04,16:13,Weekend,2,A Little Messy,All,0,0,0,0,0,1,Yes,,,Fixed table-chair,,1,0,0,0
+18,Nicol,2026-12-05,11:00,Weekend,0,A Little Messy,Some,0,0,0,0,0,0,No,,,Open table,,0,0,0,0
+19,Nicol,2026-12-05,11:00,Weekend,0,Clean,Some,0,0,0,0,0,0,No,,,Open table,,0,0,0,0
+20,Nicol,2026-12-05,11:02,Weekend,1,A Little Messy,None,0,0,0,0,0,0,No,,,Open table,,0,0,0,0
+21,Nicol,2026-12-05,11:02,Weekend,4,Clean,All,0,0,0,0,0,0,No,,,Open table,,0,0,0,0
+22,Mackenzie,2026-12-05,11:14,Weekend,0,Clean,Some,0,0,0,0,0,0,No,,,Fixed table-chair,,0,0,0,0
+23,Mackenzie,2026-12-05,11:15,Weekend,0,Clean,All,0,0,0,0,0,0,No,,,Fixed table-chair,,0,0,0,0
+24,Mackenzie,2026-12-05,11:16,Weekend,0,Clean,Some,0,0,0,0,0,0,No,,,Open table,Tables filled from trend: all other weekend Mackenzie visits were Clean,0,0,0,0
+25,Mackenzie,2026-12-05,11:16,Weekend,0,Clean,All,0,0,0,0,0,0,No,,,Fixed table-chair,,0,0,0,0
+26,Loeb,2026-12-05,11:26,Weekend,1,A Little Messy,All,0,0,0,0,0,0,No,,,Open table,,0,1,0,0
+27,Loeb,2026-12-05,11:27,Weekend,1,Very Messy (not clean),All,0,0,0,0,0,0,No,,,Open table,,0,1,1,0
+28,Loeb,2026-12-05,11:29,Weekend,0,Clean,All,0,0,0,0,0,0,No,,,Fixed table-chair,,0,0,0,0
+29,Loeb,2026-12-05,11:30,Weekend,0,Clean,All,0,0,0,0,0,0,No,,,Fixed table-chair,,0,0,0,0
+30,MacOdrum Library,2026-12-05,11:34,Weekend,4,A Little Messy,All,0,0,0,0,0,0,No,,,Closed-in desk,,1,0,0,0
+31,MacOdrum Library,2026-12-05,11:35,Weekend,2,Clean,All,0,0,0,0,0,0,No,,,Closed-in desk,,0,0,0,0
+32,MacOdrum Library,2026-12-05,11:37,Weekend,0,Clean,All,0,0,0,0,0,0,No,,,Single table,,0,0,0,0
+33,Loeb,2026-12-05,11:38,Weekend,4,Clean,None,0,0,0,0,0,0,No,,Labelled Loeb but GPS and time match the library; check photo,Closed-in desk,,0,0,0,0
+34,MacOdrum Library,2026-12-07,17:28,Weekday,6+,A Little Messy,All,0,0,0,0,0,1,Yes,,,Closed-in desk,,0,0,0,0
+35,MacOdrum Library,2026-12-07,17:29,Weekday,6+,A Little Messy,None,0,0,0,0,0,1,Yes,,,Closed-in desk,,0,0,0,0
+36,MacOdrum Library,2026-12-07,19:03,Weekday,3,A Little Messy,All,0,0,0,0,0,0,No,,,Large table,,0,0,0,0
+37,MacOdrum Library,2026-12-07,19:04,Weekday,6+,Very Messy (not clean),None,0,1,0,0,0,0,Yes,,,Single table,,0,0,0,0
+38,MacOdrum Library,2026-12-07,19:05,Weekday,6+,Clean,Some,0,0,0,0,0,0,No,,,Large table,,0,0,0,0
+39,MacOdrum Library,2026-12-07,19:00,Weekday,6+,Clean,None,0,0,0,0,0,0,No,,,Closed-in desk,,1,0,0,0
+40,Loeb,2026-12-07,19:10,Weekday,4,A Little Messy,Some,0,0,1,0,0,0,Yes,,,Open table,,0,1,0,0
+41,Loeb,2026-12-07,19:11,Weekday,4,A Little Messy,Some,0,0,0,0,0,1,Yes,,,Open table,,0,0,0,0
+42,Loeb,2026-12-07,19:11,Weekday,3,A Little Messy,All,0,0,0,0,0,0,No,,,Open table,,0,0,0,0
+43,Loeb,2026-12-07,19:12,Weekday,6+,Clean,All,0,0,0,0,0,0,No,,,Fixed table-chair,,0,0,0,0
+44,Loeb,2026-12-07,19:15,Weekday,5,Very Messy (not clean),None,0,1,0,1,0,1,Yes,,,Open table,,0,0,0,0
+45,Mackenzie,2026-12-07,19:55,Weekday,3,A Little Messy,Some,0,0,0,0,0,0,No,,,Open table,,0,0,0,0
+46,Mackenzie,2026-12-07,19:56,Weekday,4,Clean,Some,0,0,1,0,0,0,Yes,,,Single table,,0,0,0,0
+47,Mackenzie,2026-12-07,19:57,Weekday,3,A Little Messy,Some,0,0,0,0,0,1,Yes,,,Open table,,0,0,0,0
+48,Mackenzie,2026-12-07,20:00,Weekday,5,A Little Messy,None,0,0,0,0,0,0,No,,,Open table,Building filled from timing (right after Mackenzie visits at 7:55-7:57 p.m.); Tables filled from trend: Monday Mackenzie open tables were A Little Messy,0,0,0,0
+49,Nicol,2026-12-08,11:45,Weekday,3,A Little Messy,Some,0,0,0,1,0,0,Yes,,,Open table,,0,0,0,0
+50,Nicol,2026-12-08,11:45,Weekday,4,A Little Messy,None,0,0,0,0,0,0,No,,"Date and time filled in as Dec 8, 11:45",Open table,,0,0,0,0
+51,Nicol,2026-12-08,11:45,Weekday,0 5,A Little Messy,Some,0,0,0,1,0,0,Yes,,Two answers for people (0 and 5); pick one,Open table,,0,0,0,1
+52,MacOdrum Library,2026-12-08,12:00,Weekday,3,A Little Messy,Some,0,1,0,1,0,0,Yes,,,Open table,,0,0,0,0
