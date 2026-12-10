@@ -12,11 +12,13 @@ I built a recording form in KoBoToolbox that asked for the building, the type of
 
 
 ## 3. Data Collection & Transformation
-[your writing]
+
+In total, I recorded 50 submissions. To compare weekends and weekdays, I used the date each of each visit to determine weekday or weekend and marked whether any garbage was left behind. I then calculated the percentage of visits with garbage for each, and used a chi-square test to check whether the difference was likely real or just chance. For the sonification, I gave each visit a mess score based on the table condition (Clean = 1, A Little Messy = 3, Very Messy = 4). I cleaned the data in Excel and did the analysis in R using Google Colab. I originally planned to use space syntax, which measures how deep or tucked away each study space is, and I also tried several network graphs linking buildings, study spaces and what was left behind. However, I did not like the way these represented my data, since the networks showed how often I visited each space more than how messy it was. I switched to heat maps instead, which show the share of visits where each kind of mess was found and how strongly different things are correlated. These also gave a clearer and more visually appealing way to see the patterns.
 
 Data: [pdap_data.csv](pdap_data.csv) · Code: [analysis notebook](pdap_analysis.ipynb)
 
 ## 4. Findings
+
 
 ### When spaces get messy
 ![Garbage left: weekend vs weekday](weekday_weekend.png)
@@ -46,7 +48,7 @@ Data: [pdap_data.csv](pdap_data.csv) · Code: [analysis notebook](pdap_analysis.
 Low notes = clean tables, high notes = messy ones.
 
 **Library**
-<audio controls src="library.mp3"></audio>
+<audio controls src="library.mp3.mp3"></audio>
 
 **Loeb**
 <audio controls src="loeb.mp3"></audio>
