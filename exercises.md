@@ -10,7 +10,18 @@ title: Practice Exercises
 
 # Practice Exercises
 
-All of my weekly exercises are in my research compendium: [PDAP compendium](https://github.com/Isaiah978/PDAP) (https://github.com/Isaiah978/Week-one)
+All of my weekly exercises are in my research compendium: [PDAP compendium](https://github.com/Isaiah978/PDAP) 
+
+Here are all my interactions with course content:
+
+(https://github.com/Isaiah978/Week-one)
+(https://github.com/Isaiah978/week-2)
+(https://github.com/Isaiah978/week-3)
+(https://github.com/Isaiah978/week-Four)
+(https://github.com/Isaiah978/week-6)
+(https://github.com/Isaiah978/week_7)
+(https://github.com/Isaiah978/week-10)
+(https://github.com/Isaiah978/week_2)
 
 # Thoughts on the Exercises I used in my work 
 
